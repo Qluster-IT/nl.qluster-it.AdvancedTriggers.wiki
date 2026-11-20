@@ -1,6 +1,6 @@
 # Advanced Triggers Wiki instructions
 
-Follow `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md`.
+Before making changes, follow `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md` for Wiki guidance, `C:\Users\Qlustrator\.copilot\instructions\homey-develop.md` for development and Homey testing, and `C:\Users\Qlustrator\.copilot\instructions\homey-app.md` for relevant app conventions.
 
 - Verify the twelve active card IDs against the source; each typed trigger, starter, and return variant needs its own page.
 - Explain fixed-interval debounce, not a timer reset after each new request. Missing or zero debounce values use 1000 ms.
